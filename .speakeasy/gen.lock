@@ -1,0 +1,614 @@
+lockVersion: 2.0.0
+id: 467db955-7c0a-4ccc-8578-019ecaa5b018
+management:
+  docChecksum: 68a5dff174a4d4f21b279d09f8b73a3e
+  docVersion: 1.0.0
+  speakeasyVersion: 1.603.0
+  generationVersion: 2.681.1
+  releaseVersion: 0.0.2
+  configChecksum: dad2390dd9d1c2c47783a039d1b79021
+features:
+  ruby:
+    constsAndDefaults: 0.1.1
+    core: 3.10.0
+    flattening: 2.81.1
+    globalSecurity: 2.81.8
+    globalSecurityFlattening: 0.1.0
+    globalServerURLs: 2.82.4
+    nameOverrides: 2.81.2
+    pagination: 0.1.0
+    responseFormat: 0.1.0
+generatedFiles:
+  - .gitattributes
+  - .rubocop.yml
+  - Gemfile
+  - Gemfile.lock
+  - Rakefile
+  - USAGE.md
+  - docs/models/components/passagemeta.md
+  - docs/models/components/passageresponse.md
+  - docs/models/components/security.md
+  - docs/models/errors/error.md
+  - docs/models/operations/getpassageaudiorequest.md
+  - docs/models/operations/getpassageaudioresponse.md
+  - docs/models/operations/getpassagehtmlrequest.md
+  - docs/models/operations/getpassagehtmlresponse.md
+  - docs/models/operations/getpassagetextrequest.md
+  - docs/models/operations/getpassagetextresponse.md
+  - docs/models/operations/indentusing.md
+  - docs/models/operations/result.md
+  - docs/models/operations/searchpassagesrequest.md
+  - docs/models/operations/searchpassagesresponse.md
+  - docs/models/operations/searchpassagesresponsebody.md
+  - docs/models/operations/verse.md
+  - docs/sdks/esv/README.md
+  - docs/sdks/passages/README.md
+  - esv-sdk.gemspec
+  - extra.rbi
+  - lib/crystalline.rb
+  - lib/crystalline/metadata_fields.rb
+  - lib/crystalline/module.rb
+  - lib/crystalline/types.rb
+  - lib/crystalline/utils.rb
+  - lib/esv-sdk.rb
+  - lib/esv/esv.rb
+  - lib/esv/models/callbacks.rb
+  - lib/esv/models/components.rb
+  - lib/esv/models/components/passagemeta.rb
+  - lib/esv/models/components/passagemeta.rbi
+  - lib/esv/models/components/passageresponse.rb
+  - lib/esv/models/components/passageresponse.rbi
+  - lib/esv/models/components/security.rb
+  - lib/esv/models/components/security.rbi
+  - lib/esv/models/errors.rb
+  - lib/esv/models/errors/apierror.rb
+  - lib/esv/models/errors/apierror.rbi
+  - lib/esv/models/errors/error.rb
+  - lib/esv/models/errors/error.rbi
+  - lib/esv/models/operations.rb
+  - lib/esv/models/operations/getpassageaudio_request.rb
+  - lib/esv/models/operations/getpassageaudio_request.rbi
+  - lib/esv/models/operations/getpassageaudio_response.rb
+  - lib/esv/models/operations/getpassageaudio_response.rbi
+  - lib/esv/models/operations/getpassagehtml_request.rb
+  - lib/esv/models/operations/getpassagehtml_request.rbi
+  - lib/esv/models/operations/getpassagehtml_response.rb
+  - lib/esv/models/operations/getpassagehtml_response.rbi
+  - lib/esv/models/operations/getpassagetext_request.rb
+  - lib/esv/models/operations/getpassagetext_request.rbi
+  - lib/esv/models/operations/getpassagetext_response.rb
+  - lib/esv/models/operations/getpassagetext_response.rbi
+  - lib/esv/models/operations/indent_using.rb
+  - lib/esv/models/operations/indent_using.rbi
+  - lib/esv/models/operations/result.rb
+  - lib/esv/models/operations/result.rbi
+  - lib/esv/models/operations/searchpassages_request.rb
+  - lib/esv/models/operations/searchpassages_request.rbi
+  - lib/esv/models/operations/searchpassages_response.rb
+  - lib/esv/models/operations/searchpassages_response.rbi
+  - lib/esv/models/operations/searchpassages_responsebody.rb
+  - lib/esv/models/operations/searchpassages_responsebody.rbi
+  - lib/esv/models/operations/verse.rb
+  - lib/esv/models/operations/verse.rbi
+  - lib/esv/passages.rb
+  - lib/esv/sdk_hooks/hooks.rb
+  - lib/esv/sdk_hooks/types.rb
+  - lib/esv/sdkconfiguration.rb
+  - lib/esv/sdkconfiguration.rbi
+  - lib/esv/utils/forms.rb
+  - lib/esv/utils/headers.rb
+  - lib/esv/utils/query_params.rb
+  - lib/esv/utils/request_bodies.rb
+  - lib/esv/utils/retries.rb
+  - lib/esv/utils/security.rb
+  - lib/esv/utils/url.rb
+  - lib/esv/utils/utils.rb
+  - sorbet/config
+  - sorbet/rbi/annotations/.gitattributes
+  - sorbet/rbi/gems/.gitattributes
+  - sorbet/tapioca/config.yml
+  - sorbet/tapioca/require.rb
+examples:
+  getPassageHtml:
+    StandardReference:
+      parameters:
+        query:
+          q: "John 1:1"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          include-css-link: true
+          inline-styles: false
+          wrapping-div: true
+          div-classes: "esv"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    CompactNotation:
+      parameters:
+        query:
+          q: "jn11.35"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          include-css-link: true
+          inline-styles: false
+          wrapping-div: true
+          div-classes: "esv"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    ChapterRange:
+      parameters:
+        query:
+          q: "Genesis 1-3"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          include-css-link: true
+          inline-styles: false
+          wrapping-div: true
+          div-classes: "esv"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    NumericalEncoding:
+      parameters:
+        query:
+          q: "43011035"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          include-css-link: true
+          inline-styles: false
+          wrapping-div: true
+          div-classes: "esv"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    DigitalRange:
+      parameters:
+        query:
+          q: "01001001-01011032"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          include-css-link: true
+          inline-styles: false
+          wrapping-div: true
+          div-classes: "esv"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    MultiReference:
+      parameters:
+        query:
+          q: "John1.1;Genesis1.1"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          include-css-link: true
+          inline-styles: false
+          wrapping-div: true
+          div-classes: "esv"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    StructuredDigital:
+      parameters:
+        query:
+          q: "19001001-19001006,19003001-19003008"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          include-css-link: true
+          inline-styles: false
+          wrapping-div: true
+          div-classes: "esv"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    speakeasy-default-get-passage-html:
+      parameters:
+        query:
+          q: "<value>"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          include-css-link: true
+          inline-styles: false
+          wrapping-div: true
+          div-classes: "esv"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+  searchPassages:
+    speakeasy-default-search-passages:
+      parameters:
+        query:
+          q: "<value>"
+          page-size: 20
+          page: 1
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+  getPassageAudio:
+    StandardReference:
+      parameters:
+        query:
+          q: "John 1:1"
+      responses:
+        "200":
+          audio/mpeg: "0xFbA0e37D97"
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    CompactNotation:
+      parameters:
+        query:
+          q: "jn11.35"
+      responses:
+        "200":
+          audio/mpeg: "0x3978c386C0"
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    ChapterRange:
+      parameters:
+        query:
+          q: "Genesis 1-3"
+      responses:
+        "200":
+          audio/mpeg: "0x26A9df0F3b"
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    NumericalEncoding:
+      parameters:
+        query:
+          q: "43011035"
+      responses:
+        "200":
+          audio/mpeg: "0x32eB986f8A"
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    DigitalRange:
+      parameters:
+        query:
+          q: "01001001-01011032"
+      responses:
+        "200":
+          audio/mpeg: "0xcCDA8a93FF"
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    MultiReference:
+      parameters:
+        query:
+          q: "John1.1;Genesis1.1"
+      responses:
+        "200":
+          audio/mpeg: "0x3eD7Ff7Db0"
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    StructuredDigital:
+      parameters:
+        query:
+          q: "19001001-19001006,19003001-19003008"
+      responses:
+        "200":
+          audio/mpeg: "0xdd7F900e8a"
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+  getPassageText:
+    StandardReference:
+      parameters:
+        query:
+          q: "John 1:1"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          indent-using: "space"
+          indent-paragraphs: 2
+          indent-poetry: 2
+          indent-poetry-lines: 4
+          indent-declares: 40
+          indent-psalm-doxology: 30
+          line-length: 0
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    CompactNotation:
+      parameters:
+        query:
+          q: "jn11.35"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          indent-using: "space"
+          indent-paragraphs: 2
+          indent-poetry: 2
+          indent-poetry-lines: 4
+          indent-declares: 40
+          indent-psalm-doxology: 30
+          line-length: 0
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    ChapterRange:
+      parameters:
+        query:
+          q: "Genesis 1-3"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          indent-using: "space"
+          indent-paragraphs: 2
+          indent-poetry: 2
+          indent-poetry-lines: 4
+          indent-declares: 40
+          indent-psalm-doxology: 30
+          line-length: 0
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    NumericalEncoding:
+      parameters:
+        query:
+          q: "43011035"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          indent-using: "space"
+          indent-paragraphs: 2
+          indent-poetry: 2
+          indent-poetry-lines: 4
+          indent-declares: 40
+          indent-psalm-doxology: 30
+          line-length: 0
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    DigitalRange:
+      parameters:
+        query:
+          q: "01001001-01011032"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          indent-using: "space"
+          indent-paragraphs: 2
+          indent-poetry: 2
+          indent-poetry-lines: 4
+          indent-declares: 40
+          indent-psalm-doxology: 30
+          line-length: 0
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    MultiReference:
+      parameters:
+        query:
+          q: "John1.1;Genesis1.1"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          indent-using: "space"
+          indent-paragraphs: 2
+          indent-poetry: 2
+          indent-poetry-lines: 4
+          indent-declares: 40
+          indent-psalm-doxology: 30
+          line-length: 0
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    StructuredDigital:
+      parameters:
+        query:
+          q: "19001001-19001006,19003001-19003008"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          indent-using: "space"
+          indent-paragraphs: 2
+          indent-poetry: 2
+          indent-poetry-lines: 4
+          indent-declares: 40
+          indent-psalm-doxology: 30
+          line-length: 0
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+    speakeasy-default-get-passage-text:
+      parameters:
+        query:
+          q: "<value>"
+          include-passage-references: true
+          include-verse-numbers: true
+          include-first-verse-numbers: true
+          include-footnotes: true
+          include-footnote-body: true
+          include-headings: true
+          include-short-copyright: false
+          include-copyright: false
+          include-passage-horizontal-lines: false
+          include-heading-horizontal-lines: false
+          horizontal-line-length: 55
+          include-selahs: true
+          indent-using: "space"
+          indent-paragraphs: 2
+          indent-poetry: 2
+          indent-poetry-lines: 4
+          indent-declares: 40
+          indent-psalm-doxology: 30
+          line-length: 0
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"code": "<value>", "message": "<value>"}
+examplesVersion: 1.0.2

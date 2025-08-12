@@ -1,0 +1,12 @@
+# PassageResponse
+
+
+## Fields
+
+| Field                                                                           | Type                                                                            | Required                                                                        | Description                                                                     |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| `query`                                                                         | *T.nilable(::String)*                                                           | :heavy_minus_sign:                                                              | The passage reference that was requested                                        |
+| `canonical`                                                                     | *T.nilable(::String)*                                                           | :heavy_minus_sign:                                                              | The canonical version of the passage reference                                  |
+| `parsed`                                                                        | T::Array<T::Array<*::Integer*>>                                                 | :heavy_minus_sign:                                                              | Array of parsed passage references                                              |
+| `passage_meta`                                                                  | T::Array<[Models::Components::PassageMeta](../../models/shared/passagemeta.md)> | :heavy_minus_sign:                                                              | N/A                                                                             |
+| `passages`                                                                      | T::Array<*::String*>                                                            | :heavy_minus_sign:                                                              | Array of formatted passage text                                                 |
